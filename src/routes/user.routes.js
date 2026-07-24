@@ -2,8 +2,13 @@ import { Router } from 'express';
 import { loginUser, registerUser, logOutUser, refreshNewToken, changeCurrentPassword, getCurrentUser , updateProfile , updateUserAvatar , updateUserCoverImage, getUserChannels, getUserVideoWatchHistory} from '../controllers/user.controller.js';
 import { upload } from '../middlewars/multer.middleware.js';
 import { verifyJWT } from '../middlewars/auth.middlewere.js';
+import { createRequire } from 'module';
+import { createRequire } from 'module';
 
+const require = createRequire(import.meta.url);
 
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 export const router = Router();
 
